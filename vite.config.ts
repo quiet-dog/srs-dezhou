@@ -4,6 +4,7 @@ import vue from '@vitejs/plugin-vue'
 import electron from 'vite-plugin-electron/simple'
 import pkg from './package.json'
 import vuetify from 'vite-plugin-vuetify'
+import path from 'node:path'
 
 
 // https://vitejs.dev/config/
@@ -77,5 +78,10 @@ export default defineConfig(({ command }) => {
       }
     })(),
     clearScreen: false,
+    resolve: {
+      alias: {
+        '@': path.resolve(__dirname, 'src'),
+      }
+    }
   }
 })

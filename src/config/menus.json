@@ -1,0 +1,14 @@
+[
+    {
+        "name": "主页",
+        "path": "/home"
+    },
+    {
+        "name": "配置项",
+        "path": "/config"
+    },
+    {
+        "name": "帮助",
+        "path": "/help"
+    }
+]

@@ -1,10 +1,9 @@
 import { createApp } from 'vue'
 import App from './App.vue'
-
 import 'viewerjs/dist/viewer.css'
 import VueViewer from 'v-viewer'
-
 import './style.css'
+import { router } from './router'
 
 // import './demos/ipc'
 // 判断是浏览器还是electron
@@ -30,6 +29,7 @@ const vuetify = createVuetify({
 createApp(App)
   .use(vuetify)
   .use(VueViewer)
+  .use(router)
   .mount('#app')
   .$nextTick(() => {
     postMessage({ payload: 'removeLoading' }, '*')

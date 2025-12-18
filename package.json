@@ -25,6 +25,7 @@
     "preview": "vite preview"
   },
   "devDependencies": {
+    "@types/ovenplayer": "^0.10.13",
     "@vitejs/plugin-vue": "^5.2.4",
     "electron": "^29.4.6",
     "electron-builder": "^24.13.3",
@@ -37,9 +38,11 @@
   },
   "dependencies": {
     "jessibuca": "^4.0.0",
+    "ovenplayer": "0.10.46-beta.0",
     "v-viewer": "^3.0.22",
     "viewerjs": "^1.11.7",
     "vite-plugin-vuetify": "^2.1.2",
+    "vue-router": "^4.6.4",
     "vuetify": "^3.11.3"
   }
 }
